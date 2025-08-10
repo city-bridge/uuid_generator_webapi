@@ -1,0 +1,9 @@
+{
+  "database": {
+    "url": "mysql+pymysql://username:password@localhost:3306/uuid_generator"
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  }
+}
